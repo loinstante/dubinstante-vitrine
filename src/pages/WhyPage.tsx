@@ -205,7 +205,7 @@ export const WhyPage: React.FC = () => {
     },
     {
       label: 'Systèmes d\'exploitation supportés',
-      dub: 'Linux et Windows (macOS en attente, Android en réécriture)',
+      dub: 'Windows, Linux, macOS (non signé) + Android & iPadOS (Bêta)',
       voiceq: 'macOS uniquement',
       mosaic: 'Windows uniquement',
       synchronos: 'Windows uniquement',
@@ -280,7 +280,7 @@ export const WhyPage: React.FC = () => {
     },
     {
       label: 'Supported Operating Systems',
-      dub: 'Linux and Windows (macOS on hold, Android being rebuilt)',
+      dub: 'Windows, Linux, macOS (unsigned) + Android & iPadOS (Beta)',
       voiceq: 'macOS only',
       mosaic: 'Windows only',
       synchronos: 'Windows only',

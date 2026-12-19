@@ -123,12 +123,8 @@ export interface Translations {
     btnDownload: string;
     allReleases: string;
     sourceCode: string;
-    macTitle: string;
-    macDesc: string;
-    macLink: string;
-    androidTitle: string;
-    androidDesc: string;
-    androidLink: string;
+    companionTitle: string;
+    companionSubtitle: string;
   };
   footer: {
     brandDesc: string;
@@ -186,7 +182,8 @@ const translations: Record<Language, Translations> = {
       stat2Label:
         "Jusqu'à 4 bandes rythmo et 4 micros enregistrés en simultané.",
       stat3Value: CURRENT_VERSION,
-      stat3Label: "Refonte UI majeure, en route vers la v1.0 finale.",
+      stat3Label:
+        "Rendu GPU OpenGL, comping multi-prises et apps tablettes, vers la v1.0.",
     },
     hero: {
       eyebrow: "Studio libre de doublage et de bande rythmo",
@@ -272,20 +269,15 @@ const translations: Record<Language, Translations> = {
       eyebrow: "Téléchargements",
       title: "Télécharger DubInstante.",
       subtitle:
-        "Disponible gratuitement pour Windows et Linux (Debian, Arch). Sans inscription ni carte bancaire.",
+        "Disponible gratuitement pour Windows, Linux et macOS (non signé), ainsi qu'en bêta sur tablettes Android et iPadOS. Sans inscription ni carte bancaire.",
       yourOs: "Votre OS",
       fileLabel: "Fichier :",
       btnDownload: "Télécharger",
       allReleases: "Toutes les versions et binaires sur GitHub Releases",
       sourceCode: "Dépôt de code source",
-      macTitle: "macOS — en attente",
-      macDesc:
-        "La version macOS est mise de côté : sans licence développeur Apple, l'application ne peut pas être autorisée à utiliser les micros, donc à enregistrer. Le build Apple Silicon de la v0.12.0 reste publié sur GitHub à titre expérimental.",
-      macLink: "Voir le build macOS expérimental sur GitHub",
-      androidTitle: "Android — refonte en cours",
-      androidDesc:
-        "L\u2019application Android est réécrite de zéro pour les tablettes, avec environ 95 % des fonctions du studio (hors enregistrement multi-micro). Elle arrive avec la v0.13. La v0.6 sur GitHub n\u2019était qu\u2019un test de découverte, à ne pas prendre pour le résultat final.",
-      androidLink: "Voir l\u2019ancien test v0.6 sur GitHub",
+      companionTitle: "Applications compagnons tablettes (Bêta)",
+      companionSubtitle:
+        "Versions bêta téléchargeables directement avant les tests matériels et la publication sur Google Play et l'App Store.",
     },
     footer: {
       brandDesc:
@@ -370,7 +362,8 @@ const translations: Record<Language, Translations> = {
       stat2Value: "4 tracks",
       stat2Label: "Up to 4 rythmo bands and 4 microphones recorded at once.",
       stat3Value: CURRENT_VERSION,
-      stat3Label: "Major UI overhaul, heading towards final v1.0.",
+      stat3Label:
+        "OpenGL GPU rendering, multi-take comping & tablet apps, heading to v1.0.",
     },
     hero: {
       eyebrow: "Free & Open-Source Dubbing and Rythmo Band Studio",
@@ -456,20 +449,15 @@ const translations: Record<Language, Translations> = {
       eyebrow: "Downloads",
       title: "Download DubInstante.",
       subtitle:
-        "Freely available for Windows and Linux (Debian, Arch). No credit card, no registration.",
+        "Freely available for Windows, Linux and macOS (unsigned), plus beta tablet apps for Android and iPadOS. No credit card, no registration.",
       yourOs: "Your OS",
       fileLabel: "File:",
       btnDownload: "Download",
       allReleases: "All releases and binaries on GitHub Releases",
       sourceCode: "Source code repository",
-      macTitle: "macOS — on hold",
-      macDesc:
-        "The macOS version is on hold: without an Apple developer licence, the app cannot be granted microphone access, and therefore cannot record. The v0.12.0 Apple Silicon build remains on GitHub as an experimental release.",
-      macLink: "See the experimental macOS build on GitHub",
-      androidTitle: "Android — being rebuilt",
-      androidDesc:
-        "The Android app is being rewritten from scratch for tablets, with about 95% of the studio features (minus multi-microphone recording). It arrives with v0.13. The v0.6 build on GitHub was only a discovery experiment, not representative of the final app.",
-      androidLink: "See the old v0.6 experiment on GitHub",
+      companionTitle: "Companion tablet apps (Beta)",
+      companionSubtitle:
+        "Beta builds available for direct download ahead of hardware testing and Google Play / App Store publishing.",
     },
     footer: {
       brandDesc:

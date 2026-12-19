@@ -10,7 +10,8 @@ const FEATURES_FR = [
     num: '01',
     title: 'Lecture vidéo ultra-fluide & OpenGL',
     items: [
-      'Rendu OpenGL — Décodage Qt 6 Multimedia (FFmpeg) affiché sur une surface OpenGL',
+      'Rendu vidéo GPU (OpenGL) — Textures OpenGL (remplacement de QPainter) avec support HiDPI et plein écran fluide',
+      'Timecode SMPTE (HH:MM:SS:FF) — Affichage synchronisé au framerate vidéo',
       'Navigation image par image — Précision chirurgicale (frame à frame) au millième de seconde',
       'Synchronisation temps réel — Audio, vidéo et bandes rythmo verrouillés sur la même horloge',
       'Contrôle de vitesse dynamique — De 1% à 400% pour la répétition et l\'analyse du débit',
@@ -22,6 +23,7 @@ const FEATURES_FR = [
     title: 'Bandes rythmo éditables (1 à 4 pistes)',
     items: [
       'Jusqu\'à 4 bandes dynamiques — Gérez plusieurs comédiens ou une piste de repères cues',
+      'Mode d\'édition anti-domino — Préserve l\'alignement aval lors de la frappe et des suppressions',
       'Édition directe en place — Saisie de texte avec prévisualisation immédiate sur la bande',
       'Personnalisation typographique — Polices studio, couleurs de texte et 4 styles visuels',
       'Navigation tactile & clic — Sautez instantanément au timecode en cliquant sur la bande',
@@ -32,8 +34,9 @@ const FEATURES_FR = [
     num: '03',
     title: 'Enregistrement multipiste (jusqu\'à 4 micros)',
     items: [
+      'Multi-prises & Comping — Enregistrement, découpe et sélection multi-prises directement sur la timeline',
       'Capture simultanée 4 micros — Enregistrez jusqu\'à 4 pistes vocales distinctes en direct',
-      'Paramètres indépendants par piste — Assignez un micro physique, un gain, un style visuel et une couleur d\'apparence propre à chaque piste',
+      'Profils de sorties audio stabilisés — Détection à chaud, indicateur [déconnecté] et bascule automatique vers la sortie système par défaut',
       'Monitoring temps réel — Vumètres dB réactifs et sliders de gain ergonomiques par piste',
       'Qualité Broadcast WAV — Capture WAV non compressée prête pour le mixage pro',
       'Mode plein écran sans distraction — Immersion visuelle totale pour les comédiens au micro',
@@ -44,7 +47,8 @@ const FEATURES_FR = [
     title: 'Export FFmpeg broadcast & sessions .dbi',
     items: [
       'Export FFmpeg — H.264 + AAC par défaut ; H.265, ProRes, VP9, PCM 24 bits ou copie du flux vidéo (sans réencodage) en mode expert',
-      'Format conteneur .dbi — Fichiers de projet compacts, autonomes et 100% locaux',
+      'Format conteneur .dbi & fichiers récents — Accès rapide aux 10 derniers projets depuis le menu Fichier',
+      'Internationalisation (10 langues) — FR, EN, ES, PT-BR, DE, IT, JA, ZH-CN, RU et AR (droite à gauche)',
       'Export d\'archives portables — Paquetez vos sessions en ZIP pour les partager au studio son',
       'I/O Asynchrone — Sauvegardes en tâche de fond, sans bloquer l\'interface',
     ],
@@ -56,7 +60,8 @@ const FEATURES_EN = [
     num: '01',
     title: 'Buttery-smooth OpenGL video playback',
     items: [
-      'OpenGL rendering — Qt 6 Multimedia (FFmpeg) decoding drawn on an OpenGL surface',
+      'GPU video rendering (OpenGL) — OpenGL textures (replacing QPainter) with HiDPI support and smooth fullscreen',
+      'SMPTE timecode (HH:MM:SS:FF) — Display locked to the video frame rate',
       'Frame-by-frame stepping — Millisecond-accurate positioning with the arrow keys',
       'Real-time master clock lock — Audio, video, and rythmo bands tightly locked together',
       'Dynamic speed control — 1% to 400% for line practice and fast editorial review',
@@ -68,6 +73,7 @@ const FEATURES_EN = [
     title: 'Dynamic editable rythmo bands (1 to 4 tracks)',
     items: [
       'Up to 4 parallel tracks — Direct multiple dialogue tracks or sync cue points',
+      'Anti-domino editing mode — Preserves downstream alignment while typing and deleting',
       'Direct in-place typing — Enter text with immediate preview straight on the moving band',
       'Complete studio typography — Fonts, colors, and 4 high-contrast pro visual themes',
       'Click-to-scrub navigation — Jump directly to any timecode with a single click',
@@ -78,8 +84,9 @@ const FEATURES_EN = [
     num: '03',
     title: 'Direct multi-track recording (up to 4 microphones)',
     items: [
+      'Multi-takes & Comping — Recording, cutting and multi-take selection directly on the timeline',
       'Simultaneous 4-mic capture — Record up to 4 distinct vocal takes simultaneously',
-      'Independent track parameters — Assign dedicated physical microphones, volume, and visual styling/colors per track',
+      'Stabilized audio output profiles — Hot-plug detection, [disconnected] indicator and automatic fallback to the system default output',
       'Live visual monitoring — Real-time reactive dB meters and studio gain sliders per track',
       'Broadcast WAV fidelity — Uncompressed WAV capture ready for final mixing',
       'Distraction-free fullscreen — Total visual immersion for the voice talents at the mic',
@@ -90,7 +97,8 @@ const FEATURES_EN = [
     title: 'FFmpeg exports & .dbi sessions',
     items: [
       'FFmpeg export — H.264 + AAC by default; H.265, ProRes, VP9, 24-bit PCM or video stream copy (no re-encoding) in expert mode',
-      'Compact .dbi format — Self-contained, lightweight binary project files',
+      'Compact .dbi format & recent files — Quick access to the 10 most recent projects from the File menu',
+      'Internationalization (10 languages) — FR, EN, ES, PT-BR, DE, IT, JA, ZH-CN, RU and AR (right-to-left)',
       'Portable ZIP archives — Package entire sessions to share with audio post-production',
       'Asynchronous I/O — Background saves that do not block the interface',
     ],
@@ -132,31 +140,35 @@ const MODULES_EN = [
 ];
 
 const PLATFORMS_FR = [
-  { os: 'Windows 10 / 11', detail: 'Archive ZIP portable (.zip), exécutable DubInstante, FFmpeg inclus' },
-  { os: 'macOS (en attente)', detail: 'Sans licence développeur Apple, l\'application ne peut pas être autorisée à utiliser les micros : version mise de côté' },
-  { os: 'Linux (Debian & Arch)', detail: 'Archive ZIP (.zip) contenant une AppImage par famille de distribution' },
-  { os: 'Android (tablette, v0.13)', detail: 'Application réécrite de zéro, environ 95 % des fonctions du studio, hors multi-micro' },
+  { os: 'Windows 10 / 11', detail: 'Installeur Setup.exe (64-bit), FFmpeg inclus' },
+  { os: 'Linux (x86_64)', detail: 'AppImage universelle x86_64 (Debian, Ubuntu, Arch, Fedora…)' },
+  { os: 'macOS (non signé)', detail: 'Image disque .dmg, notarisation officielle en attente de licence Apple Developer' },
+  { os: 'Android (Bêta)', detail: 'APK arm64 — refonte studio tablette en Kotlin / Compose 2.0' },
+  { os: 'iPadOS (Bêta · non signé)', detail: 'Archive .ipa — nouvelle application native en Swift / SwiftUI' },
 ];
 
 const PLATFORMS_EN = [
-  { os: 'Windows 10 / 11', detail: 'Portable ZIP package (.zip), DubInstante binary, FFmpeg included' },
-  { os: 'macOS (on hold)', detail: 'Without an Apple developer licence, the app cannot be granted microphone access: version on hold' },
-  { os: 'Linux (Debian & Arch)', detail: 'ZIP archive (.zip) containing an AppImage per distribution family' },
-  { os: 'Android (tablet, v0.13)', detail: 'App rebuilt from scratch, about 95% of the studio features, minus multi-microphone' },
+  { os: 'Windows 10 / 11', detail: 'Setup.exe installer (64-bit), FFmpeg included' },
+  { os: 'Linux (x86_64)', detail: 'Universal x86_64 AppImage (Debian, Ubuntu, Arch, Fedora…)' },
+  { os: 'macOS (unsigned)', detail: '.dmg disk image, official notarization pending Apple Developer licence' },
+  { os: 'Android (Beta)', detail: 'arm64 APK — tablet studio rewrite in Kotlin / Compose 2.0' },
+  { os: 'iPadOS (Beta · unsigned)', detail: '.ipa archive — new native app in Swift / SwiftUI' },
 ];
 
 const PREREQ_FR = [
-  { os: 'Windows', items: ['Windows 10 ou 11 (64-bit)', 'FFmpeg (embarqué automatiquement)'] },
-  { os: 'macOS', items: ['Version mise de côté', 'En attente d\'une licence développeur Apple (accès aux micros)'] },
-  { os: 'Linux', items: ['Ubuntu 22.04+, Debian 12+, Mint 21+ (glibc 2.35+)', 'Arch, EndeavourOS, Manjaro (glibc récente)'] },
-  { os: 'Android', items: ['Tablettes Android', 'En développement pour la v0.13 — réécriture complète'] },
+  { os: 'Windows', items: ['Windows 10 ou 11 (64-bit)', 'DubInstante-0.13.0-Setup.exe (FFmpeg inclus)'] },
+  { os: 'Linux', items: ['Linux x86_64 (glibc 2.35+, FUSE)', 'DubInstante-0.13.0-x86_64.AppImage'] },
+  { os: 'macOS', items: ['DubInstante-0.13.0-macOS.dmg (non signé)', 'Notarisation en attente d\'une licence Apple Developer'] },
+  { os: 'Android (Bêta)', items: ['Tablettes Android arm64 (Kotlin / Compose 2.0)', 'DubInstante-0.13.0-arm64.apk — Google Play à venir'] },
+  { os: 'iPadOS (Bêta)', items: ['iPad (Swift / SwiftUI)', 'DubInstante-0.13.0-iPadOS.ipa non signé — App Store à venir'] },
 ];
 
 const PREREQ_EN = [
-  { os: 'Windows', items: ['Windows 10 or 11 (64-bit)', 'FFmpeg (pre-bundled in package)'] },
-  { os: 'macOS', items: ['Version on hold', 'Waiting for an Apple developer licence (microphone access)'] },
-  { os: 'Linux', items: ['Ubuntu 22.04+, Debian 12+, Mint 21+ (glibc 2.35+)', 'Arch, EndeavourOS, Manjaro (recent glibc)'] },
-  { os: 'Android', items: ['Android tablets', 'In development for v0.13 — full rewrite'] },
+  { os: 'Windows', items: ['Windows 10 or 11 (64-bit)', 'DubInstante-0.13.0-Setup.exe (FFmpeg included)'] },
+  { os: 'Linux', items: ['Linux x86_64 (glibc 2.35+, FUSE)', 'DubInstante-0.13.0-x86_64.AppImage'] },
+  { os: 'macOS', items: ['DubInstante-0.13.0-macOS.dmg (unsigned)', 'Notarization pending an Apple Developer licence'] },
+  { os: 'Android (Beta)', items: ['Android arm64 tablets (Kotlin / Compose 2.0)', 'DubInstante-0.13.0-arm64.apk — Google Play coming soon'] },
+  { os: 'iPadOS (Beta)', items: ['iPad (Swift / SwiftUI)', 'Unsigned DubInstante-0.13.0-iPadOS.ipa — App Store coming soon'] },
 ];
 
 export const FeaturesPage: React.FC = () => {
@@ -326,7 +338,7 @@ export const FeaturesPage: React.FC = () => {
             <h3 className="font-display font-bold text-xl text-[var(--text-primary)] mb-6">
               {isEn ? 'Operating Systems & System Requirements' : 'Systèmes d\'exploitation & Prérequis'}
             </h3>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
               {prereq.map((p, i) => {
                 const plat = platforms[i];
                 return (

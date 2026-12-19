@@ -19,55 +19,55 @@ const QUICK_STEPS_EN = [
 ];
 
 const FEATURES_FR = [
-  { emoji: '🎬', title: 'Lecture Vidéo', items: [
-    'Rendu OpenGL accéléré par GPU via Qt 6 Multimedia',
+  { emoji: '🎬', title: 'Lecture Vidéo & Timecode SMPTE', items: [
+    'Rendu vidéo GPU par textures OpenGL (support HiDPI, plein écran fluide)',
+    'Timecode SMPTE (HH:MM:SS:FF) synchronisé au framerate vidéo',
     'Navigation image par image avec timeline visuelle',
-    'Sync temps réel audio/vidéo/bandes rythmo',
     'Vitesse de lecture ajustable (1% à 400%)',
   ]},
   { emoji: '📝', title: 'Système de Bande Rythmo', items: [
     'Jusqu\'à 4 bandes indépendantes pour les workflows complexes',
-    'Édition directe avec aperçu en temps réel',
+    'Mode d\'édition anti-domino : préserve l\'alignement aval lors de la frappe et des suppressions',
     'Styles visuels : Classique, Gradient moderne, Minimaliste, Contourné',
     'Navigation par clic : sautez au timecode instantanément',
   ]},
-  { emoji: '🎙️', title: 'Enregistrement Multipiste (4 Micros)', items: [
-    'Enregistrement simultané jusqu\'à 4 pistes vocales distinctes',
-    'Sélection de micro physique indépendante par piste',
-    'Paramètres distincts par piste : gain, monitoring et style d\'apparence',
+  { emoji: '🎙️', title: 'Multi-prises, Comping & Audio', items: [
+    'Enregistrement, découpe et sélection multi-prises directement sur la timeline',
+    'Jusqu\'à 4 micros simultanés avec gain et monitoring indépendants',
+    'Profils de sorties audio stabilisés : détection à chaud, indicateur [déconnecté] et bascule auto',
     'Capture WAV non compressé haute fidélité synchronisée au timecode',
   ]},
-  { emoji: '📦', title: 'Export & Intégration', items: [
-    'Intégration FFmpeg pour fusion vidéo/audio pro',
-    'H.264 + AAC par défaut ; H.265, ProRes, PCM ou copie du flux vidéo en mode expert',
-    'Format .dbi compact, archives ZIP portables',
+  { emoji: '📦', title: 'Export, Projets & Langues', items: [
+    'Export FFmpeg : H.264 + AAC par défaut ; H.265, ProRes, PCM ou copie de flux en mode expert',
+    'Format .dbi compact, archives ZIP portables et menu des 10 fichiers récents',
+    'Interface disponible en 10 langues (FR, EN, ES, PT-BR, DE, IT, JA, ZH-CN, RU, AR)',
     'I/O asynchrone : sauvegardes sans bloquer l\'interface',
   ]},
 ];
 
 const FEATURES_EN = [
-  { emoji: '🎬', title: 'Video Playback Engine', items: [
-    'GPU-accelerated OpenGL canvas via native Qt 6 Multimedia',
+  { emoji: '🎬', title: 'Video Playback & SMPTE Timecode', items: [
+    'GPU video rendering via OpenGL textures (HiDPI support, smooth fullscreen)',
+    'SMPTE timecode (HH:MM:SS:FF) locked to the video frame rate',
     'Frame-by-frame stepping with audio scrubbing and visual timeline',
-    'Real-time sync between source audio, video and rythmo tracks',
     'Adjustable variable playback speed (1% to 400%) for delivery pacing',
   ]},
   { emoji: '📝', title: 'Rythmo Band Timeline', items: [
     'Up to 4 synchronized independent dialogue or cue tracks',
-    'Direct in-place text entry with instantaneous scrolling preview',
+    'Anti-domino editing mode: preserves downstream alignment while typing and deleting',
     'Studio visual styles: Classic, Modern Gradient, Minimalist, Outlined',
     'Interactive click navigation: jump to any exact frame in milliseconds',
   ]},
-  { emoji: '🎙️', title: 'Multi-Track Recording (4 Microphones)', items: [
-    'Simultaneous capture of up to 4 discrete vocal tracks and microphones',
-    'Discrete audio interface hardware input selection per track',
-    'Independent track parameters: gain, monitoring, and visual appearance/styling',
+  { emoji: '🎙️', title: 'Multi-takes, Comping & Audio', items: [
+    'Recording, cutting and multi-take selection directly on the timeline',
+    'Up to 4 simultaneous microphones with independent gain and monitoring',
+    'Stabilized audio output profiles: hot-plug detection, [disconnected] badge and auto fallback',
     'Lossless uncompressed WAV broadcast audio storage locked to timecode',
   ]},
-  { emoji: '📦', title: 'Export & Studio Workflows', items: [
-    'Bundled FFmpeg for audio/video export',
-    'H.264 + AAC by default; H.265, ProRes, PCM or video stream copy in expert mode',
-    'Compact binary .dbi session files, portable ZIP package archives',
+  { emoji: '📦', title: 'Export, Projects & Languages', items: [
+    'Bundled FFmpeg: H.264 + AAC by default; H.265, ProRes, PCM or stream copy in expert mode',
+    'Compact .dbi session files, portable ZIP archives and 10 recent files menu',
+    'Interface in 10 languages (FR, EN, ES, PT-BR, DE, IT, JA, ZH-CN, RU, AR)',
     'Asynchronous background saves preventing UI stutters',
   ]},
 ];

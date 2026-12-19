@@ -87,7 +87,7 @@ await writeFile(
 - Version: ${CURRENT_VERSION} (public beta)
 - Price: free
 - Licence: EUPL-1.2 (open source)
-- Platforms: Windows 10/11, Linux (AppImage). macOS on hold, Android being rewritten.
+- Platforms: Windows 10/11, Linux (AppImage), macOS (unsigned DMG), Android & iPadOS (Beta companion apps).
 - Source code: ${GITHUB_REPO_URL}
 - Website: ${SITE_URL}/ (French) and ${SITE_URL}/en (English)
 - Last updated: ${buildDate}

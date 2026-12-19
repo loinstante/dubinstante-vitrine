@@ -2,7 +2,7 @@
 
 Site vitrine moderne, interactif et ultra-rapide pour **DubInstante**, le studio de doublage vidéo et bande rythmo libre et open-source.
 
-Déployé sur : [dubinstante.vercel.app](https://dubinstante.vercel.app/)
+Déployé sur : [dubinstante.loimathos.fr](https://dubinstante.loimathos.fr/)
 
 ---
 
@@ -70,11 +70,11 @@ Pour faire pointer les boutons de téléchargement vers votre propre bucket **S3
 // src/config/downloads.ts
 export const DOWNLOAD_PLATFORMS = {
   mac: {
-    url: 'https://votre-bucket.s3.amazonaws.com/releases/DubInstante_macos_0.12.0.zip',
+    url: 'https://votre-bucket.s3.amazonaws.com/releases/DubInstante-0.13.0-macOS.dmg',
     // ...
   },
   windows: {
-    url: 'https://votre-bucket.s3.amazonaws.com/releases/DubInstante_windows_0.12.0.zip',
+    url: 'https://votre-bucket.s3.amazonaws.com/releases/DubInstante-0.13.0-Setup.exe',
     // ...
   },
   // ...

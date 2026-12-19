@@ -97,7 +97,7 @@ const DATA_FR: ComparisonData = {
       },
       {
         strong: 'Vraiment multiplateforme',
-        detail: 'fonctionne nativement sur Windows et Linux (macOS en attente, Android en réécriture).',
+        detail: 'Windows, Linux, macOS (non signé) + Android & iPadOS (Bêta).',
       },
     ],
     footerNote: '100% Libre & Gratuit · Zéro compromis technique',
@@ -204,7 +204,7 @@ const DATA_EN: ComparisonData = {
       },
       {
         strong: 'True cross-platform',
-        detail: 'runs natively on Windows and Linux (macOS on hold, Android being rebuilt).',
+        detail: 'Windows, Linux, macOS (unsigned) + Android & iPadOS (Beta).',
       },
     ],
     footerNote: '100% Free & Open-Source · Zero technical compromise',

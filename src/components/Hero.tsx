@@ -110,7 +110,7 @@ export const Hero: React.FC = () => {
             to="/download"
             className="inline-flex items-center gap-1.5 text-xs text-[var(--text-muted)] hover:text-accent transition-colors font-mono"
           >
-            <span>Windows · Linux (Debian · Arch)</span>
+            <span>Windows · Linux · macOS · Android · iPadOS</span>
             <ArrowDown className="w-3 h-3" />
           </Link>
         </div>

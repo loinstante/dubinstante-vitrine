@@ -1,6 +1,6 @@
 import { CURRENT_VERSION } from "./config/downloads";
 
-export const SITE_URL = "https://dubinstante.vercel.app";
+export const SITE_URL = "https://dubinstante.loimathos.fr";
 
 export type Language = "fr" | "en";
 export const LANGUAGES: Language[] = ["fr", "en"];
@@ -29,12 +29,12 @@ export const PAGES: { path: string; fr: PageText; en: PageText }[] = [
   {
     path: "/download",
     fr: {
-      title: `Télécharger DubInstante ${CURRENT_VERSION} — Windows et Linux`,
-      description: `Téléchargez gratuitement DubInstante ${CURRENT_VERSION} pour Windows 10/11 et Linux (AppImage Debian, Ubuntu, Arch). Sans compte ni abonnement, empreintes SHA-256.`,
+      title: `Télécharger DubInstante ${CURRENT_VERSION} — Windows, Linux, macOS`,
+      description: `Téléchargez DubInstante ${CURRENT_VERSION} pour Windows, Linux (AppImage), macOS (non signé) et en bêta sur tablettes Android et iPadOS. Gratuit, sans compte.`,
     },
     en: {
-      title: `Download DubInstante ${CURRENT_VERSION} for Windows and Linux`,
-      description: `Download DubInstante ${CURRENT_VERSION} for free on Windows 10/11 and Linux (AppImage for Debian, Ubuntu, Arch). No account, no subscription, SHA-256 checksums provided.`,
+      title: `Download DubInstante ${CURRENT_VERSION} — Windows, Linux, macOS`,
+      description: `Download DubInstante ${CURRENT_VERSION} for Windows, Linux (AppImage), macOS (unsigned) and beta tablet apps for Android and iPadOS. Free, no account.`,
     },
   },
   {
@@ -81,12 +81,12 @@ export const PAGES: { path: string; fr: PageText; en: PageText }[] = [
     fr: {
       title: "Feuille de route DubInstante — De la v0.1 à la v1.0",
       description:
-        "Historique des versions de DubInstante et prochaines étapes : prises multiples, application Android pour tablette, builds signés et version 1.0.",
+        "Historique et feuille de route de DubInstante : v0.13.0 disponible (OpenGL GPU, comping, SMPTE, 10 langues, tablettes bêta) et suite vers la v1.0.",
     },
     en: {
       title: "DubInstante Roadmap — From v0.1 to the v1.0 Release",
       description:
-        "DubInstante release history and what comes next: multiple takes, an Android tablet app, signed builds and the 1.0 release.",
+        "DubInstante release history and roadmap: v0.13.0 available (OpenGL GPU, comping, SMPTE, 10 languages, tablet betas) and next steps toward v1.0.",
     },
   },
 ];

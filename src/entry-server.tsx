@@ -69,7 +69,7 @@ function jsonLd(path: string, language: Language, buildDate: string) {
         language === "en"
           ? "Video dubbing and rythmo band software"
           : "Logiciel de doublage vidéo et de bande rythmo",
-      operatingSystem: "Windows 10, Windows 11, Linux",
+      operatingSystem: "Windows 10, Windows 11, Linux, macOS, Android, iPadOS",
       softwareVersion: CURRENT_VERSION.replace(/^v/, ""),
       datePublished: RELEASE_DATE,
       releaseNotes: CURRENT_RELEASE_URL,

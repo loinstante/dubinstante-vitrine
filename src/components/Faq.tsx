@@ -23,7 +23,7 @@ export const FAQ: Record<Language, { q: string; a: string }[]> = {
     },
     {
       q: "Sur quels systèmes fonctionne DubInstante ?",
-      a: `DubInstante ${CURRENT_VERSION} est disponible pour Windows 10 et 11 (64 bits) et pour Linux en AppImage : Ubuntu 22.04+, Debian 12+, Mint 21+, ainsi qu’Arch, EndeavourOS et Manjaro. La version macOS est en attente d’une licence développeur Apple, et l’application Android est en cours de réécriture pour la v0.13.`,
+      a: `DubInstante ${CURRENT_VERSION} est disponible pour Windows 10 et 11 (Setup.exe 64 bits), Linux (AppImage x86_64) et macOS (.dmg non signé, en attente de notarisation Apple Developer). Des applications compagnons tablettes en bêta sont aussi disponibles pour Android (.apk) et iPadOS (.ipa non signé).`,
     },
     {
       q: "DubInstante fonctionne-t-il hors-ligne ?",
@@ -61,7 +61,7 @@ export const FAQ: Record<Language, { q: string; a: string }[]> = {
     },
     {
       q: "Which operating systems does DubInstante run on?",
-      a: `DubInstante ${CURRENT_VERSION} is available for Windows 10 and 11 (64-bit) and for Linux as an AppImage: Ubuntu 22.04+, Debian 12+, Mint 21+, as well as Arch, EndeavourOS and Manjaro. The macOS version is on hold until an Apple developer licence is obtained, and the Android app is being rewritten for v0.13.`,
+      a: `DubInstante ${CURRENT_VERSION} is available for Windows 10 and 11 (64-bit Setup.exe), Linux (x86_64 AppImage) and macOS (unsigned .dmg, pending Apple Developer notarization). Beta tablet companion apps are also available for Android (.apk) and iPadOS (unsigned .ipa).`,
     },
     {
       q: "Does DubInstante work offline?",
